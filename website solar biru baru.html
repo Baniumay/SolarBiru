@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Biru - Energi Bersih, Laut Bersih</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f8ff; /* Warna latar belakang biru muda */
+        }
+        .text-gradient-blue {
+            background: linear-gradient(to right, #007bff, #00c6ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #007bff, #00c6ff);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(to right, #0056b3, #0099cc);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+        }
+        .icon-container {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(0, 123, 255, 0.1);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4 px-6 md:px-12 flex justify-between items-center rounded-b-xl">
+        <div class="flex items-center">
+            <!-- Placeholder Logo - Ganti dengan logo Solar Biru Anda yang sebenarnya -->
+            <img src="https://placehold.co/50x50/007bff/ffffff?text=SB" alt="Logo Solar Biru" class="rounded-full mr-3">
+            <a href="#" class="text-2xl font-bold text-gradient-blue">Solar Biru</a>
+        </div>
+        <nav class="hidden md:flex space-x-8">
+            <a href="#home" class="text-gray-600 hover:text-blue-600 font-medium transition duration-300">Beranda</a>
+            <a href="#about" class="text-gray-600 hover:text-blue-600 font-medium transition duration-300">Tentang Kami</a>
+            <a href="#how-it-works" class="text-gray-600 hover:text-blue-600 font-medium transition duration-300">Cara Kerja</a>
+            <a href="#impact" class="text-gray-600 hover:text-blue-600 font-medium transition duration-300">Dampak Kami</a>
+            <a href="#contact" class="text-gray-600 hover:text-blue-600 font-medium transition duration-300">Kontak</a>
+        </nav>
+        <!-- Tombol Menu Mobile (Hamburger) -->
+        <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Menu Mobile (Tersembunyi secara default) -->
+    <nav id="mobile-menu" class="md:hidden bg-white shadow-lg py-4 px-6 rounded-b-xl hidden">
+        <a href="#home" class="block py-2 text-gray-700 hover:bg-blue-50 rounded-md transition duration-300">Beranda</a>
+        <a href="#about" class="block py-2 text-gray-700 hover:bg-blue-50 rounded-md transition duration-300">Tentang Kami</a>
+        <a href="#how-it-works" class="block py-2 text-gray-700 hover:bg-blue-50 rounded-md transition duration-300">Cara Kerja</a>
+        <a href="#impact" class="block py-2 text-gray-700 hover:bg-blue-50 rounded-md transition duration-300">Dampak Kami</a>
+        <a href="#contact" class="block py-2 text-gray-700 hover:bg-blue-50 rounded-md transition duration-300">Kontak</a>
+    </nav>
+
+    <main>
+        <!-- Bagian Hero -->
+        <section id="home" class="relative bg-gradient-to-r from-blue-600 to-blue-400 text-white py-20 md:py-32 px-6 md:px-12 text-center overflow-hidden rounded-b-xl shadow-lg">
+            <!-- Latar Belakang: Gelombang dan Elemen Plastik (Gambar dihapus) -->
+            <div class="absolute inset-0 opacity-20">
+                <!-- Gambar latar belakang yang sebelumnya ada di sini telah dihapus -->
+            </div>
+            <div class="relative z-10 max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                    Mendorong Kemajuan: <span class="text-yellow-300">Sampah Menjadi Bahan Bakar</span> untuk Indonesia yang Lebih Cerah
+                </h1>
+                <p class="text-lg md:text-xl mb-10 opacity-90">
+                    Mengubah sampah plastik laut menjadi bahan bakar diesel/solar bersih untuk memberdayakan nelayan Indonesia dan mendorong kualitas ikan lokal.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#how-it-works" class="btn-primary text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition duration-300">
+                        Lihat Cara Kerjanya
+                    </a>
+                    <a href="#contact" class="bg-white text-blue-600 font-semibold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition duration-300">
+                        Bermitra Dengan Kami
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang Kami -->
+        <section id="about" class="py-16 md:py-24 px-6 md:px-12 bg-white rounded-xl shadow-lg mx-auto my-12 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Misi Kami: Laut Bersih, Kehidupan Berdaya</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Laut Indonesia yang kaya terancam oleh polusi plastik, berdampak pada kehidupan laut dan mata pencarian nelayan kita yang berdedikasi. Solar Biru menawarkan solusi terobosan.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Masalah yang Kami Pecahkan</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Jutaan ton plastik mencekik laut indah Indonesia setiap tahun, merusak ekosistem yang rapuh dan mengurangi stok ikan. Hal ini secara langsung berarti berkurangnya tangkapan dan meningkatnya biaya operasional bagi nelayan lokal yang bergantung pada laut yang sehat.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Teknologi pirolisis inovatif kami mengatasi masalah ini secara langsung, mengubah limbah berbahaya menjadi sumber daya berharga, menciptakan siklus berkelanjutan yang bermanfaat bagi lingkungan dan ekonomi.
+                    </p>
+                </div>
+                <div class="order-1 md:order-2">
+                    <!-- Gambar yang Anda unggah: SAMPAH-PLASTIK-MENGGANGGU-NELAYAN-4-scaled.jpg -->
+                    <img src="http://googleusercontent.com/file_content/13" alt="Sampah Plastik Mengganggu Nelayan" class="rounded-xl shadow-md w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Cara Kerja -->
+        <section id="how-it-works" class="py-16 md:py-24 px-6 md:px-12 bg-blue-50 rounded-xl shadow-lg mx-auto my-12 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Bagaimana Solar Biru Bekerja</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Proses kami sederhana, efisien, dan menciptakan ekonomi sirkular yang kuat.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center p-6 bg-white rounded-xl shadow-md card-shadow">
+                    <div class="icon-container mx-auto mb-4">
+                        <!-- Ikon untuk "Kumpulkan Plastik" -->
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m7 0V5a2 2 0 012-2h2a2 2 0 012 2v6m-6 0h-2"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">1. Kumpulkan Plastik</h3>
+                    <p class="text-gray-600">Nelayan dan masyarakat pesisir mengumpulkan sampah plastik laut.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl shadow-md card-shadow">
+                    <div class="icon-container mx-auto mb-4">
+                        <!-- Ikon untuk "Proses Pirolisis" -->
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.a1.724 1.724 0 002.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">2. Proses Pirolisis</h3>
+                    <p class="text-gray-600">Sampah diubah menjadi minyak mentah menggunakan unit pirolisis khusus kami.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl shadow-md card-shadow">
+                    <div class="icon-container mx-auto mb-4">
+                        <!-- Ikon untuk "Pemurnian & Produksi Bahan Bakar" -->
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1h-.75M13.5 3h-3.75V15h3.75V3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">3. Pemurnian & Produksi Bahan Bakar</h3>
+                    <p class="text-gray-600">Minyak mentah dimurnikan menjadi bahan bakar diesel/solar berkualitas tinggi.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl shadow-md card-shadow">
+                    <div class="icon-container mx-auto mb-4">
+                        <!-- Ikon untuk "Memberdayakan Nelayan" -->
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">4. Memberdayakan Nelayan</h3>
+                    <p class="text-gray-600">Bahan bakar dijual kembali kepada nelayan dengan harga terjangkau dan stabil.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Dampak Kami -->
+        <section id="impact" class="py-16 md:py-24 px-6 md:px-12 bg-white rounded-xl shadow-lg mx-auto my-12 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Menciptakan Perbedaan Nyata</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Dampak Solar Biru melampaui sekadar bahan bakar – ini tentang planet yang lebih sehat dan komunitas yang lebih kuat.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Hilirisasi Industri Perikanan (Dipindahkan ke awal) -->
+                <div class="p-6 bg-blue-50 rounded-xl shadow-md card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Hilirisasi Industri Perikanan</h3>
+                    <p class="text-gray-700">
+                        Mendukung industri pengolahan ikan (misalnya untuk sushi, ikan beku ekspor) dengan pasokan ikan berkualitas tinggi yang bebas kontaminasi mikroplastik, meningkatkan daya saing global.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-xl shadow-md card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Laut Lebih Bersih</h3>
+                    <p class="text-gray-700">
+                        Secara langsung menghilangkan berton-ton sampah plastik dari ekosistem laut Indonesia, memulihkan keanekaragaman hayati.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-xl shadow-md card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Nelayan Berdaya</h3>
+                    <p class="text-gray-700">
+                        Menyediakan bahan bakar yang terjangkau dan handal, mengurangi biaya operasional, dan meningkatkan mata pencarian.
+                    </p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-xl shadow-md card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Ekonomi Berkelanjutan</h3>
+                    <p class="text-gray-700">
+                        Menciptakan model ekonomi sirkular, menghasilkan lapangan kerja lokal, dan mempromosikan praktik ramah lingkungan.
+                    </p>
+                </div>
+                <!-- Kualitas Ikan Tangkap Lebih Baik (Dipindahkan setelah Hilirisasi) -->
+                <div class="p-6 bg-blue-50 rounded-xl shadow-md card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Kualitas Ikan Tangkap Lebih Baik</h3>
+                    <p class="text-gray-700">
+                        Karena lingkungan laut yang lebih bersih, ikan tidak tercemar mikroplastik, meningkatkan kualitas untuk konsumsi dan ekspor.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <!-- Ganti dengan gambar infografis dampak komunitas -->
+                <img src="https://placehold.co/800x450/cceeff/000000?text=Infografis+Dampak+Lingkungan+dan+Ekonomi" alt="Infografis Dampak Lingkungan dan Ekonomi" class="rounded-xl shadow-md w-full max-w-4xl mx-auto">
+            </div>
+        </section>
+
+        <!-- Bagian Ajakan Bertindak / Kontak -->
+        <section id="contact" class="py-16 md:py-24 px-6 md:px-12 bg-gradient-to-r from-blue-600 to-blue-400 text-white text-center rounded-xl shadow-lg mx-auto my-12 max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Bergabunglah dengan Gerakan Solar Biru!</h2>
+            <p class="text-lg md:text-xl mb-10 opacity-90 max-w-3xl mx-auto">
+                Baik Anda seorang nelayan, pemimpin komunitas, investor, atau advokat lingkungan, dukungan Anda dapat membuat perbedaan.
+            </p>
+            <a href="mailto:info@solarbiru.com" class="bg-white text-blue-600 font-semibold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition duration-300">
+                Hubungi Kami
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-6 md:px-12 text-center rounded-t-xl">
+        <div class="max-w-6xl mx-auto">
+            <p class="mb-4">&copy; 2025 Solar Biru. Hak Cipta Dilindungi.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Kebijakan Privasi</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Ketentuan Layanan</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fungsionalitas toggle menu mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat link diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
